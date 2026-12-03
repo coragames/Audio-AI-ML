@@ -2,9 +2,7 @@
 
 ## Welcome to my Audio AI/ML Projects repository!
 
-### This repository contains hands-on projects and experiments focused on Audio Artificial Intelligence (AI), Machine Learning (ML), Deep Learning, and Digital Signal Processing.
-
-It explores audio analysis, dataset handling, preprocessing, streaming, audio classification, and automatic speech recognition using Python and popular AI/ML libraries.
+### This repository contains hands-on projects and experiments focused on Audio Artificial Intelligence (AI), Machine Learning (ML), Deep Learning, and Digital Signal Processing. It explores audio analysis, dataset handling, preprocessing, streaming, audio classification, and automatic speech recognition using Python and popular AI/ML libraries.
 
 ## Projects
 #### 1. Audio Analysis
@@ -138,4 +136,4 @@ GigaSpeech Dataset
 OpenAI Whisper
 Librosa
 
-Exploring the world of Audio AI/ML, one project at a time! 🎧🚀
+Exploring the world of Audio AI/ML, one project at a time!
